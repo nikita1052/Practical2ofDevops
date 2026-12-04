@@ -1,0 +1,3 @@
+student name : rahul
+subject : python
+marks : 80
